@@ -1,0 +1,86 @@
+ {% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Home Page</title>
+   
+<link rel="stylesheet" href="{% static 'css/style.css' %}">
+    <style>
+        body{
+            margin:0;
+            font-family:Arial;
+            background-size:cover;
+            color:white;
+            text-align:center;
+        }
+
+        nav{
+            background:black;
+            padding:15px;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin:20px;
+            font-size:20px;
+        }
+
+        
+
+        .box{
+            margin-top:100px;
+            background:rgba(0,0,0,0.6);
+            width:350px;
+            margin-left:auto;
+            margin-right:auto;
+            padding:30px;
+            border-radius:15px;
+        }
+
+        input{
+            width:90%;
+            padding:10px;
+            margin:10px;
+            border:none;
+            border-radius:5px;
+        }
+
+       
+    </style>
+</head>
+<body bgcolor="persimmon">
+
+  <nav align="center">
+
+    <a href="{% url 'about' %}">About</a> 
+    <a href="{% url 'contact' %}">Contact</a> 
+    <a href="{% url 'services' %}">Services</a> 
+    <a href="{% url 'table' %}">table</a> 
+     <a href="{% url 'test' %}">test</a> 
+     <a href="{% url 'food' %}">food</a> 
+
+
+
+    </nav>
+
+    <div class="box">
+
+        <h1> Welcome </h1>
+
+        <p>My Django Stylish Website </p>
+
+        <form>
+
+            <input type="text" placeholder="Enter your name">
+
+            <input type="email" placeholder="Enter your email">
+
+            <button type="submit">Submit</button>
+
+        </form>
+
+    </div>
+
+</body>
+</html>

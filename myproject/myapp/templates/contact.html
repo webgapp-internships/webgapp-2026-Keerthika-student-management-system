@@ -1,0 +1,82 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contact Page</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+
+<body >
+
+    <nav align="center">
+        <a href="{% url 'index' %}">Home</a>
+        <a href="{% url 'about' %}">About</a>
+        <a href="{% url 'services' %}">Services</a>
+        <a href="{% url 'table' %}">Table</a>
+        <a href="{% url 'test' %}">Test</a>
+        <a href="{% url 'food' %}">food</a> 
+    </nav>
+
+    <br>
+
+    <form>
+
+        <h1>FORM DETAILS</h1>
+
+        <label>1. Name:</label><br>
+        <input type="text" name="name" placeholder="Enter your name"><br><br>
+
+        <label>2. Register Number:</label><br>
+        <input type="text" name="register_number" placeholder="Enter your register number"><br><br>
+
+        <label>3. Email:</label><br>
+        <input type="email" name="email" placeholder="Enter your email"><br><br>
+
+        <label>4. Password:</label><br>
+        <input type="password" name="password" placeholder="Enter your password"><br><br>
+
+        <label>5. Address:</label><br>
+        <input type="text" name="address" placeholder="Enter your address"><br><br>
+
+        <label>6. Age:</label><br>
+        <input type="number" name="age" placeholder="Enter your age"><br><br>
+
+        <label>7. Phone Number:</label><br>
+        <input type="tel" name="phone" placeholder="Enter your phone number"><br><br>
+
+        <label>8. Date of Birth:</label><br>
+        <input type="date" name="date_of_birth"><br><br>
+
+        <label>9. Gender:</label><br>
+        <input type="radio" name="gender" value="male"> Male
+        <input type="radio" name="gender" value="female"> Female
+        <br><br>
+
+        <label>10. College Name:</label><br>
+        <input type="text" name="college" placeholder="Enter your college name"><br><br>
+
+        <label>11. Year:</label><br>
+        <input type="text" name="year" placeholder="Enter your year"><br><br>
+
+        <label>12. Semester:</label><br>
+        <input type="number" name="semester" placeholder="Enter your semester"><br><br>
+
+        <label>13. Course:</label><br>
+        <input type="text" name="course" placeholder="Enter your course"><br><br>
+
+        <label>14. City:</label><br>
+        <input type="text" name="city" placeholder="Enter your city"><br><br>
+
+        <label>15. State:</label><br>
+        <input type="text" name="state" placeholder="Enter your state"><br><br>
+
+        <button type="submit">Submit</button>
+
+    </form>
+
+    <br>
+
+    <a href="/">Home Page</a>
+
+</body>
+</html>
