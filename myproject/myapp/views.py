@@ -24,5 +24,8 @@ def test(request):
 def food(request):
     return render(request,'food.html')
 
+def tag(request):
+    return render(request,'tag.html')
+
 
 

@@ -4,6 +4,8 @@ body{
     text-align: center;
 }
 
+/* Navigation Bar */
+
 nav{
     background-color: darkblue;
     padding: 15px;
@@ -21,61 +23,90 @@ nav a:hover{
     color: yellow;
 }
 
+/* Heading */
+
 h1{
     color: darkred;
     margin-top: 40px;
 }
+
+/* Paragraph */
 
 p{
     font-size: 20px;
     color: black;
     margin-top: 20px;
 }
+
+/* Input Box */
+
 input{
-    width:90%;
-    padding:10px;
+    width: 90%;
+    padding: 10px;
     margin-top: 20px;
-}
-button{
-    background-color: rgb(137, 229, 245);
-    color:white
-    padding:10px 20px;
-    border:10px;
-    border-radius:5px;
-    
+    border-radius: 5px;
+    border: 1px solid gray;
 }
 
+/* Button */
+
+button{
+    background-color: rgb(137, 229, 245);
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: deepskyblue;
+}
+
+/* Table */
 
 table{
     width: 90%;
-    margin:auto;
-    background-color:white;
+    margin: auto;
+    background-color: white;
     border-spacing: 0;
-    border-radius: 50px;
-    border: 2px;
-    th:first-child{
+    border-radius: 20px;
+    border: 2px ;
+    overflow: hidden;
+}
+
+/* Table Heading */
+
+th{
+    color: white;
+    background-color: burlywood;
+    padding: 10px;
+}
+
+/* Top Corner Round */
+
+th:first-child{
     border-top-left-radius: 20px;
 }
 
 th:last-child{
     border-top-right-radius: 20px;
 }
-}
 
-
-th{
-    color:white;
-    background-color: burlywood;
-    padding: 2px;
-}
+/* Table Data */
 
 td{
-    padding: 2px;
+    padding: 10px;
 }
+
+/* Even Row Color */
 
 tr:nth-child(even){
     background-color: #f2f2f2;
 }
+
+/* Form */
 
 form{
     background-color: white;
@@ -83,6 +114,5 @@ form{
     margin: 40px auto;
     padding: 20px;
     border-radius: 30px;
-    border: 2px ;
-    
+    border: 2px;
 }

@@ -10,7 +10,8 @@ urlpatterns=[
     path('services/', views.services,name='services'),
     path('table/', views.table,name='table'),
     path('test/', views.test,name='test'),
-     path('food/', views.food,name='food')
+     path('food/', views.food,name='food'),
+     path('tag/', views.tag,name='tag'),
 
 
 
