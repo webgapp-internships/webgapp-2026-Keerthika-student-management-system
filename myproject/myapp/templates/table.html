@@ -4,245 +4,176 @@
 
 <head>
     <title>Student Table</title>
-    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 </head>
 
-<body>
+<body class="bg-light">
 
-    <nav align="center">
+<!-- Navbar -->
+<nav class="navbar navbar-dark bg-dark p-3">
+    <div class="container">
 
-        <a href="{% url 'index' %}">Home</a>
-        <a href="{% url 'about' %}">About</a>
-        <a href="{% url 'contact' %}">Contact</a>
-        <a href="{% url 'services' %}">Services</a>
-        <a href="{% url 'test' %}">Test</a>
-        <a href="{% url 'food' %}">food</a> 
-        <a href="{% url 'tag' %}">tag</a> 
+        <a class="navbar-brand" href="#">College System</a>
 
-    </nav>
+        <div>
+            <a class="btn btn-outline-light btn-sm me-2" href="{% url 'index' %}">Home</a>
+            <a class="btn btn-outline-light btn-sm me-2" href="{% url 'about' %}">About</a>
+            <a class="btn btn-outline-light btn-sm me-2" href="{% url 'contact' %}">Contact</a>
+            <a class="btn btn-outline-light btn-sm" href="{% url 'food' %}">Food</a>
+            <a class="btn btn-outline-light btn-sm" href="{% url 'student_form' %}">Form</a>
+            <a class="btn btn-outline-light btn-sm" href="{% url 'student_result' %}">student_result</a>
 
-    <br>
-<h1>Student datas</h1>
-    <center>
 
-        <div style="overflow-x:auto;">
-
-            <table border="1" cellpadding="1">
-
-                <tr>
-                    <th>S.NO</th>
-                    <th>NAME</th>
-                    <th>REGISTER NUMBER</th>
-                    <th>EMAIL</th>
-                    <th>PASSWORD</th>
-                    <th>ADDRESS</th>
-                    <th>AGE</th>
-                    <th>PHONE NUMBER</th>
-                    <th>DATE OF BIRTH</th>
-                    <th>GENDER</th>
-                    <th>COLLEGE NAME</th>
-                    <th>YEAR</th>
-                    <th>SEMESTER</th>
-                    <th>COURSE</th>
-                    <th>CITY</th>
-                    <th>STATE</th>
-                </tr>
-
-                <tr>
-                    <td>1</td>
-                    <td>Keerthi</td>
-                    <td>25501853</td>
-                    <td>keerthi1311@gmail.com</td>
-                    <td>keerthi123</td>
-                    <td>Tpk</td>
-                    <td>18</td>
-                    <td>9876543210</td>
-                    <td>11-10-2008</td>
-                    <td>Female</td>
-                    <td>GPCW</td>
-                    <td>2 Year</td>
-                    <td>4 Sem</td>
-                    <td>Python</td>
-                    <td>Madurai</td>
-                    <td>Tamil Nadu</td>
-                </tr>
-
-                <tr>
-                    <td>2</td>
-                    <td>Muneesh</td>
-                    <td>25501858</td>
-                    <td>muneesh123@gmail.com</td>
-                    <td>muneeswari123</td>
-                    <td>Jeeva Nagar</td>
-                    <td>18</td>
-                    <td>7010574832</td>
-                    <td>08-12-2008</td>
-                    <td>Female</td>
-                    <td>GPCW</td>
-                    <td>2 Year</td>
-                    <td>4 Sem</td>
-                    <td>HTML</td>
-                    <td>Madurai</td>
-                    <td>Tamil Nadu</td>
-                </tr>
-
-                <tr>
-                    <td>3</td>
-                    <td>Karthika</td>
-                    <td>25501855</td>
-                    <td>karthikasg123@gmail.com</td>
-                    <td>karthika123</td>
-                    <td>Villapuram</td>
-                    <td>18</td>
-                    <td>9150456789</td>
-                    <td>08-12-2008</td>
-                    <td>Female</td>
-                    <td>GPCW</td>
-                    <td>2 Year</td>
-                    <td>4 Sem</td>
-                    <td>Java</td>
-                    <td>Madurai</td>
-                    <td>Tamil Nadu</td>
-                </tr>
-
-                <tr>
-                    <td>4</td>
-                    <td>Sathya</td>
-                    <td>25501856</td>
-                    <td>sathya31@gmail.com</td>
-                    <td>sathya31</td>
-                    <td>Vilacheri</td>
-                    <td>19</td>
-                    <td>9087654321</td>
-                    <td>31-05-2008</td>
-                    <td>Female</td>
-                    <td>GPCW</td>
-                    <td>2 Year</td>
-                    <td>4 Sem</td>
-                    <td>CSS</td>
-                    <td>Madurai</td>
-                    <td>Tamil Nadu</td>
-                </tr>
-
-                <tr>
-                    <td>5</td>
-                    <td>Dhanushiya</td>
-                    <td>25501889</td>
-                    <td>dhanusiya123@gmail.com</td>
-                    <td>dhanushiya123</td>
-                    <td>Tpk</td>
-                    <td>20</td>
-                    <td>8067895432</td>
-                    <td>12-12-2006</td>
-                    <td>Female</td>
-                    <td>GPCW</td>
-                    <td>3 Year</td>
-                    <td>6 Sem</td>
-                    <td>C++</td>
-                    <td>Madurai</td>
-                    <td>Tamil Nadu</td>
-                </tr>
-
-                <tr>
-                    <td>6</td>
-                    <td>Anushiya</td>
-                    <td>25501832</td>
-                    <td>anusiya123@gmail.com</td>
-                    <td>anushiya123</td>
-                    <td>Tpk</td>
-                    <td>20</td>
-                    <td>8967895432</td>
-                    <td>13-12-2009</td>
-                    <td>Female</td>
-                    <td>GPCW</td>
-                    <td>1 Year</td>
-                    <td>2 Sem</td>
-                    <td>C</td>
-                    <td>Madurai</td>
-                    <td>Tamil Nadu</td>
-                </tr>
-
-                <tr>
-                    <td>7</td>
-                    <td>Vignesh</td>
-                    <td>25501857</td>
-                    <td>vicky1113@gmail.com</td>
-                    <td>vignesh1311</td>
-                    <td>Tpk</td>
-                    <td>20</td>
-                    <td>8608405815</td>
-                    <td>13-03-2009</td>
-                    <td>Male</td>
-                    <td>TNGPTC</td>
-                    <td>3 Year</td>
-                    <td>6 Sem</td>
-                    <td>Python</td>
-                    <td>Madurai</td>
-                    <td>Tamil Nadu</td>
-                </tr>
-
-                <tr>
-                    <td>8</td>
-                    <td>Karthikeyan</td>
-                    <td>25501858</td>
-                    <td>karthi123@gmail.com</td>
-                    <td>karthi123</td>
-                    <td>Tpk</td>
-                    <td>18</td>
-                    <td>9086542145</td>
-                    <td>17-08-2008</td>
-                    <td>Male</td>
-                    <td>TNGPTC</td>
-                    <td>2 Year</td>
-                    <td>4 Sem</td>
-                    <td>HTML</td>
-                    <td>Madurai</td>
-                    <td>Tamil Nadu</td>
-                </tr>
-
-                <tr>
-                    <td>9</td>
-                    <td>Suresh</td>
-                    <td>25501860</td>
-                    <td>suresh123@gmail.com</td>
-                    <td>suresh123</td>
-                    <td>Pudhur</td>
-                    <td>20</td>
-                    <td>9087654321</td>
-                    <td>10-10-2008</td>
-                    <td>Male</td>
-                    <td>TNGPTC</td>
-                    <td>3 Year</td>
-                    <td>6 Sem</td>
-                    <td>C++</td>
-                    <td>Madurai</td>
-                    <td>Tamil Nadu</td>
-                </tr>
-
-                <tr>
-                    <td>10</td>
-                    <td>Adhithiya</td>
-                    <td>25501861</td>
-                    <td>adhitiya123@gmail.com</td>
-                    <td>adhitiya123</td>
-                    <td>Pasumalai</td>
-                    <td>20</td>
-                    <td>6897543212</td>
-                    <td>10-01-2006</td>
-                    <td>Male</td>
-                    <td>TNGPTC</td>
-                    <td>3 Year</td>
-                    <td>6 Sem</td>
-                    <td>C++</td>
-                    <td>Madurai</td>
-                    <td>Tamil Nadu</td>
-                </tr>
-
-            </table>
 
         </div>
 
-    </center>
+    </div>
+</nav>
+
+<!-- Title -->
+<div class="container mt-4 text-center">
+    <h2 class="text-primary">Student Data Table</h2>
+</div>
+
+<!-- Table -->
+<div class="container mt-3">
+
+<div class="card shadow p-3">
+
+<div class="table-responsive">
+
+<table class="table table-bordered table-striped table-hover text-center align-middle">
+
+    <thead class="table-dark">
+        <tr>
+            <th>S.NO</th>
+            <th>NAME</th>
+            <th>REGISTER NUMBER</th>
+            <th>EMAIL</th>
+            <th>PASSWORD</th>
+            <th>ADDRESS</th>
+            <th>AGE</th>
+            <th>PHONE NUMBER</th>
+            <th>DATE OF BIRTH</th>
+            <th>GENDER</th>
+            <th>COLLEGE NAME</th>
+            <th>YEAR</th>
+            <th>SEMESTER</th>
+            <th>COURSE</th>
+            <th>CITY</th>
+            <th>STATE</th>
+        </tr>
+    </thead>
+
+    <tbody>
+
+        <tr>
+            <td>1</td>
+            <td>Keerthi</td>
+            <td>25501853</td>
+            <td>keerthi@gmail.com</td>
+            <td>keerthi123</td>
+            <td>Tpk</td>
+            <td>18</td>
+            <td>9876543210</td>
+            <td>11-10-2008</td>
+            <td>Female</td>
+            <td>GPCW</td>
+            <td>2 Year</td>
+            <td>4 Sem</td>
+            <td>Python</td>
+            <td>Madurai</td>
+            <td>Tamil Nadu</td>
+        </tr>
+
+        <tr>
+            <td>2</td>
+            <td>Muneesh</td>
+            <td>25501858</td>
+            <td>muneesh@gmail.com</td>
+            <td>munees123</td>
+            <td>Jeeva Nagar</td>
+            <td>18</td>
+            <td>7010574832</td>
+            <td>08-12-2008</td>
+            <td>Female</td>
+            <td>GPCW</td>
+            <td>2 Year</td>
+            <td>4 Sem</td>
+            <td>HTML</td>
+            <td>Madurai</td>
+            <td>Tamil Nadu</td>
+        </tr>
+
+        <tr>
+            <td>3</td>
+            <td>Karthika</td>
+            <td>25501855</td>
+            <td>karthika@gmail.com</td>
+            <td>karthi123</td>
+            <td>Villapuram</td>
+            <td>18</td>
+            <td>9150456789</td>
+            <td>08-12-2008</td>
+            <td>Female</td>
+            <td>GPCW</td>
+            <td>2 Year</td>
+            <td>4 Sem</td>
+            <td>Java</td>
+            <td>Madurai</td>
+            <td>Tamil Nadu</td>
+        </tr>
+
+        <tr>
+            <td>4</td>
+            <td>Sathya</td>
+            <td>25501856</td>
+            <td>sathya@gmail.com</td>
+            <td>sathya123</td>
+            <td>Vilacheri</td>
+            <td>19</td>
+            <td>9087654321</td>
+            <td>31-05-2008</td>
+            <td>Female</td>
+            <td>GPCW</td>
+            <td>2 Year</td>
+            <td>4 Sem</td>
+            <td>CSS</td>
+            <td>Madurai</td>
+            <td>Tamil Nadu</td>
+        </tr>
+
+        <tr>
+            <td>5</td>
+            <td>Dhanushiya</td>
+            <td>25501889</td>
+            <td>dhanushiya@gmail.com</td>
+            <td>dhanushiya123</td>
+            <td>Tpk</td>
+            <td>20</td>
+            <td>8067895432</td>
+            <td>12-12-2006</td>
+            <td>Female</td>
+            <td>GPCW</td>
+            <td>3 Year</td>
+            <td>6 Sem</td>
+            <td>C++</td>
+            <td>Madurai</td>
+            <td>Tamil Nadu</td>
+        </tr>
+
+    </tbody>
+
+</table>
+
+</div>
+
+</div>
+
+</div>
+
 
 </body>
 </html>

@@ -10,8 +10,13 @@ urlpatterns=[
     path('services/', views.services,name='services'),
     path('table/', views.table,name='table'),
     path('test/', views.test,name='test'),
-     path('food/', views.food,name='food'),
-     path('tag/', views.tag,name='tag'),
+    path('food/', views.food,name='food'),
+    path('college/', views.college,name='college'),
+    path('tag/', views.tag,name='tag'),
+    path('form/', views.student_form,name='student_form'),
+    path('result/', views.Student_result,name='student_result'),
+   path('student_edit/<int:id>', views.Student_edit, name='student_edit'),
+   path('student_delete/<int:id>', views.Student_delete, name='student_delete'),
 
 
 
