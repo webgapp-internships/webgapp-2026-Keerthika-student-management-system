@@ -40,9 +40,7 @@
             border-radius:15px;
             display:flex;
             align-items:center;
-
             padding-left:25px;
-
             font-size:32px;
             font-weight:bold;
             color:#1e3c72;
@@ -122,6 +120,67 @@
             color:#333;
         }
 
+        /* =========================
+           MEDIA QUERY
+        ========================== */
+
+        @media(max-width:768px){
+
+            .header{
+                width:95%;
+                margin:15px auto;
+                height:auto;
+                padding:15px;
+                justify-content:center;
+            }
+
+            .logo{
+                width:100%;
+                height:auto;
+                padding:15px;
+                font-size:24px;
+                text-align:center;
+                justify-content:center;
+            }
+
+            .main{
+                flex-direction:column;
+                width:95%;
+                margin:auto;
+                gap:20px;
+            }
+
+            .sidebar{
+                width:100%;
+            }
+
+            .content{
+                width:100%;
+            }
+
+            .menu a{
+                font-size:18px;
+            }
+
+            .content h1{
+                font-size:24px;
+            }
+
+            .content p{
+                font-size:16px;
+                line-height:26px;
+            }
+
+            .Colleges-box h1{
+                font-size:22px;
+            }
+
+            .Colleges-box p{
+                font-size:16px;
+            }
+
+        }
+
     </style>
 
 </head>
@@ -131,7 +190,7 @@
     <div class="header">
 
         <div class="logo">
-                Colleges  Management
+                Colleges Management
         </div>
 
     </div>
@@ -153,17 +212,17 @@
 
             <div class="menu">
 
-                <a href=""> =>  Home</a>
+                <a href=""> => Home</a>
 
-                <a href=""> =>  Students</a>
+                <a href=""> => Students</a>
 
-                <a href=""> =>  Staff</a>
+                <a href=""> => Staff</a>
 
-                <a href=""> =>  Courses</a>
+                <a href=""> => Courses</a>
 
-                <a href=""> =>  Exams</a>
+                <a href=""> => Exams</a>
 
-                <a href=""> =>  Contact</a>
+                <a href=""> => Contact</a>
 
             </div>
 

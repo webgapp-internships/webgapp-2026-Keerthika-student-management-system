@@ -46,17 +46,17 @@
         .navbar-brand{
             font-size:30px;
             font-weight:bold;
-            color:orange !important;
+            color:orange ;
         }
 
         .nav-link{
-            color:white !important;
+            color:white ;
             margin-left:15px;
             transition:0.3s;
         }
 
         .nav-link:hover{
-            color:orange !important;
+            color:orange ;
         }
 
         /* Home Slider */
@@ -206,6 +206,84 @@
             text-align:center;
             padding:20px;
             font-size:18px;
+        }
+
+        @media(max-width:768px){
+
+            .navbar-brand{
+                font-size:24px;
+            }
+
+            .nav-link{
+                margin-left:0;
+                text-align:center;
+                padding:10px;
+            }
+
+            #homeSlider img{
+                height:70vh;
+            }
+
+            .carousel-caption{
+                bottom:20%;
+            }
+
+            .carousel-caption h1{
+                font-size:35px;
+            }
+
+            .carousel-caption p{
+                font-size:16px;
+            }
+
+            .gallery{
+                padding:50px 0;
+            }
+
+            .gallery img{
+                height:220px;
+            }
+
+            .menu-section{
+                padding:50px 0;
+            }
+
+            .menu-card img{
+                height:220px;
+            }
+
+            .contact{
+                padding:50px 15px;
+            }
+
+            .contact-card{
+                padding:25px;
+            }
+
+            .contact-title{
+                font-size:28px;
+            }
+
+            .contact-text{
+                font-size:16px;
+            }
+
+            .email-box{
+                flex-direction:column;
+            }
+
+            .email-box input{
+                width:100%;
+            }
+
+            .email-box button{
+                width:100%;
+            }
+
+            footer{
+                font-size:15px;
+            }
+
         }
 
     </style>
@@ -425,6 +503,8 @@
 
             <div class="row g-4">
 
+                <!-- Pizza -->
+
                 <div class="col-md-4">
 
                     <div class="card menu-card shadow-lg border-0">
@@ -463,6 +543,8 @@
 
                 </div>
 
+                <!-- Burger -->
+
                 <div class="col-md-4">
 
                     <div class="card menu-card shadow-lg border-0">
@@ -500,6 +582,8 @@
                     </div>
 
                 </div>
+
+                <!-- Pasta -->
 
                 <div class="col-md-4">
 
